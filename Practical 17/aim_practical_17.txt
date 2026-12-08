@@ -1,0 +1,2 @@
+Experiment No. 17
+Aim: Write a program to print the 6x6 multiplication grid pattern (1 to 6 rows and columns) using nested loops.

@@ -1,0 +1,2 @@
+Experiment No. 29
+Aim: Implement a C program to store the information of five employees using both array of structures and array within structure.

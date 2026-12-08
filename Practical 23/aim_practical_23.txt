@@ -1,0 +1,2 @@
+Experiment No. 23
+Aim: Given an array of integers, find and display all duplicate elements in the array.

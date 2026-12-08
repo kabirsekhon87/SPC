@@ -1,0 +1,2 @@
+Experiment No. 16
+Aim: Write a program to print left-aligned and right-aligned half pyramid asterisk (*) patterns using nested loops.
